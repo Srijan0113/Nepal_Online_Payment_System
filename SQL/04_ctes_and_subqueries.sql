@@ -66,4 +66,4 @@ WITH recent AS (
     GROUP BY instrument
 )
 Select round(avg(total_transactions),0) as avg_txn_count
-from recent;
+from recent; 
