@@ -1,0 +1,14 @@
+{
+    "sqltools.connections": [
+        {
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "database": "nepal_online_payment",
+            "name": "Nepal_Online_Payment",
+            "username": "postgres"
+        }
+    ]
+}
