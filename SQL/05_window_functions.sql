@@ -56,3 +56,25 @@ FROM monthly
 WHERE previous_month = period_end - INTERVAL '1 month'
 ORDER BY mom_growth_pct
 LIMIT 10;
+
+-- 3. Top 5 instruments in each BS year, using RANK()
+WITH yearly AS (
+    SELECT
+        bs_year,
+        instrument,
+        SUM(txn_count) * 1.0 / COUNT(*) AS avg_monthly_count
+    FROM payment_transactions
+    GROUP BY bs_year, instrument
+),
+ranked AS (
+    SELECT
+        bs_year,
+        instrument,
+        ROUND((avg_monthly_count / 1000000.0)::numeric, 2) AS avg_monthly_million,
+        RANK() OVER (PARTITION BY bs_year ORDER BY avg_monthly_count DESC) AS rank_in_year
+    FROM yearly
+)
+SELECT *
+FROM ranked
+WHERE rank_in_year <= 5
+ORDER BY bs_year, rank_in_year;
