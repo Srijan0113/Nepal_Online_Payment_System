@@ -2,7 +2,22 @@
  
 An interactive dashboard on Nepal's monthly payment system statistics (July 2023 to October 2026). It covers both **transaction count** and **transaction amount** for 17 payment instruments, and uses the same definitions as the Python and SQL analysis: the **last 12 months (Nov 2025 to Oct 2026)** compared with the **previous 12 months (Nov 2024 to Oct 2025)**.
  
-*(Add dashboard screenshots here, for example `images/01_overview.png`.)*
+## Dashboard preview
+
+### 1. Overview
+![Overview](images/01_overview.png)
+
+### 2. Growth
+![Growth](images/02_growth.png)
+
+### 3. Seasonality
+![Seasonality](images/03_seasonality.png)
+
+### 4. Data Quality
+![Data Quality](images/04_data_quality.png)
+
+### 5. Count vs Value
+![Count vs Value](images/05_count_vs_value.png)
  
 ---
  
