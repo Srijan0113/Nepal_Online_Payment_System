@@ -31,7 +31,11 @@ All three use the same definitions. "Last 12 months" means Nov 2025 to Oct 2026,
 
 **File:** `Data/Cleaned/Nepal_Online_Payment_System.csv` (645 rows, 11 columns, one row per instrument per month)
 
-**Source:** monthly payment system reports (PDF), compiled into one cleaned file. *(Add the publisher name and link here.)*
+**Source:** 
+The dataset was compiled from the monthly Payment Systems Indicators published by the Payment Systems Department of Nepal Rastra Bank (NRB). It covers monthly payment transaction counts and amounts across different payment instruments from July 2023 to October 2026.
+
+- **Publisher:** Nepal Rastra Bank
+- **Source:** [NRB Payment Systems Indicators](https://www.nrb.org.np/category/indicators/)
 
 | Column | Description |
 |---|---|

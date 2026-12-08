@@ -27,6 +27,9 @@ An interactive dashboard on Nepal's monthly payment system statistics (July 2023
 |---|---|
 | `Nepal_Online_Payment_System_july_2023_to_oct_2026.pbix` | The Power BI report |
 | `images/` | Screenshots of each page |
+| `Nepal_online_payment_dashboard.pdf` | PDF export of all 5 dashboard pages, to view without Power BI |
+
+**View the dashboard:** [Open the PDF](Nepal_online_payment_dashboard.pdf)
  
 **Data source:** `Data/Cleaned/Nepal_Online_Payment_System.csv` (645 rows, one row per instrument per month).
  
