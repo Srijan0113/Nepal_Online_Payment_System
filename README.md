@@ -12,7 +12,11 @@ The same data is analysed in three tools, each with its own README:
 
 All three use the same definitions. "Last 12 months" means Nov 2025 to Oct 2026, and it is compared with the previous 12 months (Nov 2024 to Oct 2025).
 
-*(Add a dashboard screenshot here, for example `PowerBI/images/01_overview.png`.)*
+## Dashboard preview
+
+### Overview
+![Overview](/Power%20Bi/images/01_overview.png)
+
 
 ---
 
